@@ -1,0 +1,12 @@
+services:
+  opencv-build:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: opencv-build:latest
+    container_name: opencv-build
+    volumes:
+      - ../:/opencv_build
+      - ../opencv_install:/root/opencv-install
+    tty: true
+    command: ["sleep", "infinity"]

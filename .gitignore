@@ -1,0 +1,76 @@
+# Build directories
+build/
+build-*/
+!build/.gitkeep
+
+# Installation directory
+opencv_install/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Package files
+*.tar.gz
+*.tar.Z
+*.zip
+*.sh
+_CPack_Packages/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+*.whl
+
+# Logs and temporary files
+*.log
+tmp/
+*.tmp
+
+# Generated documentation
+doc/
+
+# Downloaded files
+downloads/
+
+# Configuration files (keep these if you want to version them)
+cvconfig.h
+cv_cpu_config.h
+custom_hal.hpp
+opencv_python_config.cmake
+opencv_data_config.hpp
+opencv_apps_python_tests.cfg
+opencv_python_tests.cfg
+opencv_tests_config.hpp
+text_config.hpp
+OpenCVConfig*.cmake
+OpenCVModules.cmake
+setup_vars.sh
+install_manifest.txt
